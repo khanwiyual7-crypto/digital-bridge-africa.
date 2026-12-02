@@ -1,82 +1,136 @@
 
-body {
+* {
     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
     font-family: Arial, sans-serif;
-    background-color: #ffffff;
+    line-height: 1.6;
     color: #333;
 }
 
-h1 {
-    color: #ff6600;
-    text-align: center;
-    font-size: 40px;
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
 }
-
-h2 {
-    color: #0756a5;
-}
-
-p {
-    font-size: 18px;
-    line-height: 1.6;
-}
-
-button {
-    background-color: #0756a5;
-    color: white;
-    padding: 12px 25px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-button:hover {
-    background-color: #003d75;
-}
-
-/* Header styling */
 
 header {
-    background-color: #0756a5;
-    padding: 20px;
-    text-align: center;
+    background: #102A43;
+    color: white;
+    padding: 20px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
 }
 
 header h1 {
+    font-size: 24px;
     color: white;
 }
-
-/* Navigation styling */
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 10px;
-    font-weight: bold;
+    margin-left: 15px;
 }
 
-/* Section styling */
+.hero {
+    background: #102A43;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #FF8A00;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+}
 
 section {
-    padding: 40px 20px;
+    padding: 70px 0;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #102A43;
+}
+
+#about p,
+#contact p {
+    text-align: center;
+    max-width: 750px;
+    margin: auto;
+}
+
+.services {
+    background: #F1F5F9;
+}
+
+.service-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background: white;
+    padding: 25px;
+    flex: 1;
+    min-width: 220px;
+    border-radius: 10px;
     text-align: center;
 }
 
-/* Responsive design */
-
-@media (max-width: 600px) {
-
-    nav a {
-        display: block;
-        margin: 15px;
-    }
-
-    h1 {
-        font-size: 28px;
-    }
-
-    section {
-        padding: 25px 10px;
-    }
+.service-card h3 {
+    color: #102A43;
+    margin-bottom: 15px;
 }
 
+footer {
+    background: #102A43;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .service-container {
+        flex-direction: column;
+    }
+}
