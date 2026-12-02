@@ -33,3 +33,50 @@ button {
 button:hover {
     background-color: #003d75;
 }
+
+/* Header styling */
+
+header {
+    background-color: #0756a5;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+}
+
+/* Navigation styling */
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+/* Section styling */
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Responsive design */
+
+@media (max-width: 600px) {
+
+    nav a {
+        display: block;
+        margin: 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 25px 10px;
+    }
+}
+
