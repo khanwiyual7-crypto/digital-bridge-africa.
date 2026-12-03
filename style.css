@@ -197,4 +197,16 @@ box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
   transform: translateY(-8px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+    gap: 30px;
+}
+
+.hero img {
+    width: 45%;
+    border-radius: 15px;
+}
 }
