@@ -25,10 +25,15 @@ nav a {
   color: white;
   text-decoration: none;
   margin: 10px;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: 0.3s;
 }
-
 nav a:hover {
-  color: #ff8a00;
+  background-color: #ff8a00;
+  color: white;
+}
 }
 
 .hero {
