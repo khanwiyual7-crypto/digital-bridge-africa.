@@ -147,3 +147,46 @@ footer {
   border-radius: 12px;
   margin-top: 20px;
 }
+/* PORTFOLIO SECTION */
+
+#portfolio {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+#portfolio h2 {
+  color: #102a43;
+  margin-bottom: 15px;
+}
+
+.project-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.project-card {
+  background-color: #f1f5f9;
+  padding: 25px;
+  width: 280px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.project-card h3 {
+  color: #102a43;
+  margin-bottom: 15px;
+}
+
+.project-card span {
+  display: inline-block;
+  margin-top: 15px;
+  color: #ff8a00;
+  font-weight: bold;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
