@@ -258,4 +258,35 @@ box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     color: #444;
     line-height: 1.6;
 }
+/* Header Logo */
+.logo img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    display: block;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 8%;
+    background-color: #102a43;
+}
+
+header nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    color: #ff8a00;
+}
 }
