@@ -290,3 +290,58 @@ header nav a:hover {
     color: #ff8a00;
 }
 }
+
+/* PROFESSIONAL NAVIGATION */
+
+.site-header {
+    background: #ffffff;
+    padding: 12px 6%;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo img {
+    width: 130px;
+    height: auto;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #172554;
+    font-weight: 600;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.navbar nav a:hover {
+    color: #f97316;
+}
+
+.nav-button {
+    background: #f97316;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.nav-button:hover {
+    background: #172554;
+}
