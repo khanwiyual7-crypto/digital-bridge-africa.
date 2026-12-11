@@ -9,7 +9,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    line-height: 1.6;
+    line-height: 1.7;
     color: #243047;
     background: #ffffff;
 }
@@ -21,7 +21,7 @@ a {
 /* HEADER */
 .site-header {
     background: #ffffff;
-    padding: 12px 7%;
+    padding: 15px 7%;
     box-shadow: 0 2px 12px rgba(0,0,0,0.06);
     position: sticky;
     top: 0;
@@ -35,9 +35,11 @@ a {
     gap: 25px;
 }
 
-.logo img {
-    width: 150px;
-    display: block;
+.logo {
+    color: #092d55;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 1px;
 }
 
 nav {
@@ -70,11 +72,13 @@ nav a:hover {
 
 /* HERO SECTION */
 .hero {
-    min-height: 520px;
+    min-height: 600px;
     display: flex;
     align-items: center;
     padding: 80px 10%;
-    background: linear-gradient(120deg, #092d55, #087fdb);
+    background:
+        linear-gradient(rgba(9,45,85,0.78), rgba(9,45,85,0.78)),
+        url("images/hero.jpg") center/cover no-repeat;
     color: white;
 }
 
@@ -162,7 +166,10 @@ nav a:hover {
 
 .about-image {
     width: 100%;
+    height: 380px;
+    object-fit: cover;
     border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
 }
 
 /* SERVICES SECTION */
@@ -215,6 +222,48 @@ nav a:hover {
     font-size: 13px;
 }
 
+/* BUSINESS, SCHOOL AND NGO IMAGE CARDS */
+.audience {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.audience-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.audience-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    text-align: left;
+    transition: 0.3s;
+}
+
+.audience-card:hover {
+    transform: translateY(-7px);
+}
+
+.audience-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.audience-card-content {
+    padding: 22px;
+}
+
+.audience-card h3 {
+    color: #087fdb;
+    margin-bottom: 10px;
+}
+
 /* CONTACT SECTION */
 .contact {
     background: #092d55;
@@ -261,22 +310,29 @@ footer {
     }
 
     .service-container,
-    .project-container {
+    .project-container,
+    .audience-container {
         grid-template-columns: 1fr;
     }
 
     .hero {
+        min-height: 500px;
         padding: 65px 7%;
     }
 
     .about,
     .services,
     .projects,
-    .contact {
+    .contact,
+    .audience {
         padding: 60px 7%;
     }
 
     .hero h1 {
         font-size: 36px;
+    }
+
+    .about-image {
+        height: 280px;
     }
 }
